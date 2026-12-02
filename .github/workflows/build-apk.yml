@@ -32,11 +32,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp android/app/build/outputs/apk/debug/*.apk AB2-Save-Editor-Android-v1.2-debug.apk
-          gh release delete android-v1.2 --yes --cleanup-tag || true
-          gh release create android-v1.2 AB2-Save-Editor-Android-v1.2-debug.apk --title "AB2 Save Editor Android v1.2 (debug)" --notes "Debug APK built by GitHub Actions. Use at your own risk." --target ${{ github.sha }}
+          gh release delete apk-v1.2 --yes --cleanup-tag || true
+          gh release create apk-v1.2 AB2-Save-Editor-Android-v1.2-debug.apk --title "AB2 Save Editor Android v1.2 (debug)" --notes "Debug APK built by GitHub Actions. Use at your own risk." --target ${{ github.sha }}
           mkdir -p apk && cp AB2-Save-Editor-Android-v1.2-debug.apk apk/
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add apk/AB2-Save-Editor-Android-v1.2-debug.apk
           git commit -m "Add built APK" || true
-          git push origin HEAD:${{ github.ref_name }}
+          git push origin HEAD:refs/heads/${{ github.ref_name }}
