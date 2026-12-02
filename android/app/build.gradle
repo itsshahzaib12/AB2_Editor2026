@@ -8,10 +8,10 @@ android {
 
     defaultConfig {
         applicationId "com.tinytools.ab2editor"
-        minSdk 24
+        minSdk 23
         targetSdk 29          // keeps the plain storage permission working on Android 10 and older
-        versionCode 1
-        versionName "1.0"
+        versionCode 3
+        versionName "1.2"
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17

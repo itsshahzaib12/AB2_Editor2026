@@ -39,3 +39,18 @@ Expect to fix a few build errors on the first build.
 - `ShizukuHelper.java` Shizuku support (optional)
 - `MainActivity.java` the screens
 - `Guide.java` + `assets/guide/*.txt` the multi-language guide
+
+## What's new in 1.2
+- **New screen** in the same colours as the desktop editor (light and dark), numbered cards, switches, one-tap **Apply & install**.
+- **Rename trick** (Android 11+, no root): the method a user found by hand with two file managers. The app renames
+  `Android/data` for a few milliseconds, copies the save, and renames it back. Safety: always renamed back (even on
+  errors), a marker file lets the app repair the folder by itself if it is ever killed in the middle, and the game's
+  `index` is compared before writing, so a stale save is never written. Needs "All files access".
+- **Currencies**: gems, Black Pearls, bird tokens, arena tickets, arena match tickets, Tower of Fortune tickets, energy,
+  daily-challenge energy, Black Pearl free spins. **Spells**: Golden Duck, Blizzard, Hot Chili, Pig Inflater, Mighty Eagle.
+- **Journey** unlock (and optional "move me"), **bird level up to 700** (50 and up = Legendary).
+- **Unlock section**: switch on any of the 14 birds (Fuzzy/Teal and Shade/Dahlia included), **all hats**, **max slingshot**.
+  The formats were copied from a save the game itself rewrote after these edits (confirmed working on a real phone).
+- `assets/costume-config.json` is the game's hat list. Refresh it from `files/Blueprints/game-1-costume-config.json`
+  when new hats come out.
+- Not built or run on a phone yet. Open the folder in Android Studio and send any build error.

@@ -1,27 +1,28 @@
-CÓMO USARLO (unos 5 minutos)
+CÓMO USARLO (unos 3 minutos)
 
 ANTES DE EMPEZAR
-• Cierra Angry Birds 2. Ábrelo una vez antes para que tenga una partida guardada. El juego necesita internet al abrirlo de nuevo.
-• Úsalo bajo tu propio riesgo: editar los datos del juego puede afectar a tu cuenta. La app hace una copia de seguridad cada vez.
+• Cierra Angry Birds 2 por completo. Ábrelo una vez antes para que tenga una partida guardada. El juego necesita internet al abrirlo de nuevo.
+• Úsalo bajo tu responsabilidad: editar datos del juego puede afectar tu cuenta. La app guarda una copia cada vez que pulsas "Check access".
 
-PASO 1 - LLEGAR A LA PARTIDA (botón "Check access")
+1 · CONECTAR CON EL JUEGO
 • Android 10 o anterior: solo permite el acceso al almacenamiento.
-• Android 11 o 12: pulsa "Pick folder", elige Android > data > com.rovio.baba y luego "Use this folder".
-• Android 13 o posterior: necesitas root o la app gratuita Shizuku. Instala Shizuku, inícialo con Depuración inalámbrica (opciones de desarrollador), pulsa "Allow Shizuku" y luego "Check access".
+• Android 11 o más nuevo, sin root: toca "Rename trick". Permite "All files access", vuelve y tócalo otra vez. La app cambia el nombre de Android/data unos milisegundos, copia la partida y le devuelve el nombre. Si la app se detiene a medias, devuelve el nombre sola la próxima vez que se abra (o toca "Fix data folder").
+• Android 11 o 12, otra forma: toca "Pick folder", elige Android > data > com.rovio.baba y "Use this folder".
+• Root o la app gratuita Shizuku (iníciala con Wireless Debugging): la app la usa sola.
+Después toca "Check access".
 
-PASO 2 - TU CLAVE
-Pega tu clave de 512 caracteres y pulsa "Save key". Solo se queda en este teléfono.
+2 · TU CLAVE
+Pega tu clave de 512 caracteres y toca "Save key". Solo se queda en este teléfono.
 
-PASO 3 - CARGAR
-Pulsa "Load my save". Deberías ver tus gemas y tu nivel.
+3 · TU PARTIDA
+Se carga sola. Las casillas de abajo muestran lo que tienes ahora.
 
-PASO 4 - EDITAR
-Escribe los números que quieras (deja vacío para no cambiar). Límites: monedas hasta 999,999,999, nivel de pájaro hasta 49, hechizos hasta 20. Pulsa "Apply changes".
+4 A 7 · ELIGE
+• Monedas y hechizos: escribe un número. Una casilla vacía mantiene el valor. Límite 999,999,999 (hechizos 9,999).
+• Journey: desbloquea el mapa hasta un nivel. "Move me" es opcional.
+• Nivel de pájaros: de 50 en adelante es Legendary, hasta 700. Por encima de 49 la app usa una curva de tokens estimada; cargó bien en un teléfono real.
+• Unlock: activa los pájaros que quieras (Fuzzy, Shade, Stella...). Los que ya tienes aparecen desbloqueados. "All hats" da todos los sombreros. "Max slingshot" marca cada conjunto como mejorado al máximo.
 
-PASO 5 - INSTALAR
-Cierra el juego, pulsa "Install to game" y abre el juego.
-
-¿ALGO SALIÓ MAL?
-Pulsa "Restore a backup", elige una copia y escribe 222.
-
-(Las traducciones pueden tener pequeños errores.)
+8 · APLICAR E INSTALAR
+Un toque. La app comprueba la partida y el index del juego, escribe el archivo y lo vuelve a leer. Luego abre el juego.
+"Restore a backup" devuelve una copia antigua (escribe 222).

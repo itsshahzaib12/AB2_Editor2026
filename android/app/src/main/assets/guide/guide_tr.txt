@@ -1,27 +1,28 @@
-NASIL KULLANILIR (yaklaşık 5 dakika)
+NASIL KULLANILIR (yaklaşık 3 dakika)
 
 BAŞLAMADAN ÖNCE
-• Angry Birds 2'yi kapatın. Kayıt dosyası olması için daha önce bir kez açın. Oyun yeniden açıldığında internet gerekir.
-• Kendi sorumluluğunuzda kullanın: oyun verisini değiştirmek hesabınızı etkileyebilir. Uygulama her seferinde yedek alır.
+• Angry Birds 2'yi tamamen kapatın. Kayıt oluşsun diye daha önce bir kez açın. Oyun tekrar açılırken internet ister.
+• Kendi sorumluluğunuzda kullanın: oyun verisini değiştirmek hesabı etkileyebilir. Uygulama "Check access"e her bastığınızda yedek alır.
 
-ADIM 1 - KAYDA ULAŞMA ("Check access" düğmesi)
-• Android 10 veya eski: yalnızca depolama iznini verin.
-• Android 11 veya 12: "Pick folder"a dokunun, Android > data > com.rovio.baba seçin, sonra "Use this folder".
-• Android 13 veya yeni: root ya da ücretsiz Shizuku uygulaması gerekir. Shizuku'yu kurun, Kablosuz Hata Ayıklama (geliştirici seçenekleri) ile başlatın, "Allow Shizuku"ya, sonra "Check access"e dokunun.
+1 · OYUNA BAĞLAN
+• Android 10 veya eski: sadece depolama iznini verin.
+• Android 11 veya yeni, root yok: "Rename trick"e dokunun. "All files access" iznini verin, geri gelin, tekrar dokunun. Uygulama Android/data adını birkaç milisaniyeliğine değiştirir, kaydı kopyalar ve adı geri verir. Uygulama ortada durdurulursa bir sonraki açılışta adı kendisi geri verir (veya "Fix data folder"a dokunun).
+• Android 11 veya 12, başka yol: "Pick folder"a dokunun, Android > data > com.rovio.baba seçin, sonra "Use this folder".
+• Root veya ücretsiz Shizuku uygulaması (Wireless Debugging ile başlatın): uygulama kendisi kullanır.
+Sonra "Check access"e dokunun.
 
-ADIM 2 - ANAHTARINIZ
-512 karakterlik anahtarınızı yapıştırın ve "Save key"e dokunun. Yalnızca bu telefonda kalır.
+2 · ANAHTARINIZ
+512 karakterlik anahtarınızı yapıştırın ve "Save key"e dokunun. Sadece bu telefonda kalır.
 
-ADIM 3 - YÜKLE
-"Load my save"e dokunun. Elmaslarınızı ve seviyenizi görmelisiniz.
+3 · KAYDINIZ
+Kendiliğinden yüklenir. Aşağıdaki kutular şu anki değerleri gösterir.
 
-ADIM 4 - DÜZENLE
-İstediğiniz sayıları yazın (boş bırakırsanız değişmez). Sınırlar: para birimleri 999,999,999'a, kuş seviyesi 49'a, büyüler 20'ye kadar. "Apply changes"e dokunun.
+4–7 · SEÇİN
+• Para birimleri ve büyüler: bir sayı yazın. Boş kutu değeri korur. Sınır 999,999,999 (büyüler 9,999).
+• Journey: haritayı bir seviyeye kadar açın. "Move me" isteğe bağlıdır.
+• Kuş seviyesi: 50 ve üstü Legendary, en çok 700. 49 üstünde uygulama tahmini bir jeton eğrisi kullanır; gerçek bir telefonda sorunsuz yüklendi.
+• Unlock: istediğiniz kuşları açın (Fuzzy, Shade, Stella...). Zaten sahip olduklarınız açık görünür. "All hats" tüm şapka setlerini verir. "Max slingshot" her seti tam yükseltilmiş işaretler.
 
-ADIM 5 - KUR
-Oyunu kapatın, "Install to game"e dokunun, sonra oyunu açın.
-
-BİR SORUN MU VAR?
-"Restore a backup"a dokunun, bir yedek seçin ve 222 yazın.
-
-(Çeviriler küçük hatalar içerebilir.)
+8 · UYGULA VE YÜKLE
+Tek dokunuş. Uygulama kaydı ve oyunun index dosyasını denetler, dosyayı yazar ve geri okur. Sonra oyunu açın.
+"Restore a backup" eski bir yedeği geri koyar (222 yazın).

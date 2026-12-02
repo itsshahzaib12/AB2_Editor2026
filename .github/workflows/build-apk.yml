@@ -1,7 +1,9 @@
 name: Build Android APK (manual)
 
 on:
-  workflow_dispatch:      # only runs when you click "Run workflow"
+  workflow_dispatch:      # or click "Run workflow"
+  push:
+    branches: [android-v1.2]
 
 jobs:
   build:

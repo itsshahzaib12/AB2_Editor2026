@@ -1,27 +1,28 @@
-COMO USAR (cerca de 5 minutos)
+COMO USAR (cerca de 3 minutos)
 
 ANTES DE COMEÇAR
-• Feche o Angry Birds 2. Abra-o uma vez antes para que tenha um save. O jogo precisa de internet quando for aberto de novo.
-• Use por sua conta e risco: editar os dados do jogo pode afetar sua conta. O app faz um backup toda vez.
+• Feche o Angry Birds 2 por completo. Abra-o uma vez antes para ele ter um save. O jogo precisa de internet ao abrir de novo.
+• Use por sua conta e risco: editar dados do jogo pode afetar sua conta. O app guarda um backup toda vez que você toca em "Check access".
 
-PASSO 1 - ACESSAR O SAVE (botão "Check access")
-• Android 10 ou anterior: apenas permita o acesso ao armazenamento.
-• Android 11 ou 12: toque em "Pick folder", escolha Android > data > com.rovio.baba e depois "Use this folder".
-• Android 13 ou mais novo: você precisa de root ou do app gratuito Shizuku. Instale o Shizuku, inicie com Depuração sem fio (opções do desenvolvedor), toque em "Allow Shizuku" e depois em "Check access".
+1 · CONECTAR AO JOGO
+• Android 10 ou anterior: basta permitir o armazenamento.
+• Android 11 ou mais novo, sem root: toque em "Rename trick". Permita "All files access", volte e toque de novo. O app renomeia Android/data por alguns milissegundos, copia o save e devolve o nome. Se o app for interrompido no meio, ele devolve o nome sozinho na próxima vez que abrir (ou toque em "Fix data folder").
+• Android 11 ou 12, outro jeito: toque em "Pick folder", escolha Android > data > com.rovio.baba e "Use this folder".
+• Root ou o app gratuito Shizuku (inicie com Wireless Debugging): o app usa sozinho.
+Depois toque em "Check access".
 
-PASSO 2 - SUA CHAVE
-Cole sua chave de 512 caracteres e toque em "Save key". Ela fica só neste celular.
+2 · SUA CHAVE
+Cole sua chave de 512 caracteres e toque em "Save key". Ela fica só neste telefone.
 
-PASSO 3 - CARREGAR
-Toque em "Load my save". Você deve ver suas gemas e seu nível.
+3 · SEU SAVE
+Carrega sozinho. As caixas abaixo mostram o que você tem agora.
 
-PASSO 4 - EDITAR
-Digite os números que quiser (deixe vazio para manter). Limites: moedas até 999,999,999, nível do pássaro até 49, feitiços até 20. Toque em "Apply changes".
+4 A 7 · ESCOLHA
+• Moedas e feitiços: digite um número. Caixa vazia mantém o valor. Limite 999,999,999 (feitiços 9,999).
+• Journey: desbloqueie o mapa até um nível. "Move me" é opcional.
+• Nível dos pássaros: 50 ou mais é Legendary, até 700. Acima de 49 o app usa uma curva de tokens estimada; carregou bem em um telefone real.
+• Unlock: ligue os pássaros que quiser (Fuzzy, Shade, Stella...). Os que você já tem aparecem desbloqueados. "All hats" dá todos os chapéus. "Max slingshot" marca todos os conjuntos como totalmente melhorados.
 
-PASSO 5 - INSTALAR
-Feche o jogo, toque em "Install to game" e abra o jogo.
-
-ALGO DEU ERRADO?
-Toque em "Restore a backup", escolha um e digite 222.
-
-(As traduções podem ter pequenos erros.)
+8 · APLICAR E INSTALAR
+Um toque. O app confere o save e o index do jogo, grava o arquivo e lê de volta. Depois abra o jogo.
+"Restore a backup" devolve um backup antigo (digite 222).

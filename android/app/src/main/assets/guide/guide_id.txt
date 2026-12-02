@@ -1,27 +1,28 @@
-CARA PAKAI (sekitar 5 menit)
+CARA PAKAI (sekitar 3 menit)
 
 SEBELUM MULAI
-• Tutup Angry Birds 2. Buka sekali sebelumnya supaya ada data simpanan. Game butuh internet saat dibuka lagi.
-• Gunakan dengan risiko sendiri: mengubah data game bisa memengaruhi akunmu. Aplikasi ini membuat cadangan setiap kali.
+• Tutup Angry Birds 2 sepenuhnya. Buka sekali sebelumnya agar punya save. Game butuh internet saat dibuka lagi.
+• Gunakan dengan risiko sendiri: mengubah data game bisa memengaruhi akun. Aplikasi menyimpan cadangan setiap kali kamu menekan "Check access".
 
-LANGKAH 1 - AKSES DATA SIMPANAN (tombol "Check access")
-• Android 10 atau lebih lama: cukup izinkan akses penyimpanan.
-• Android 11 atau 12: ketuk "Pick folder", pilih Android > data > com.rovio.baba, lalu "Use this folder".
-• Android 13 atau lebih baru: perlu root atau aplikasi gratis Shizuku. Pasang Shizuku, jalankan lewat Debug nirkabel (opsi pengembang), ketuk "Allow Shizuku", lalu "Check access".
+1 · HUBUNGKAN KE GAME
+• Android 10 atau lebih lama: cukup izinkan penyimpanan.
+• Android 11 atau lebih baru, tanpa root: ketuk "Rename trick". Izinkan "All files access", kembali, lalu ketuk lagi. Aplikasi mengganti nama Android/data selama beberapa milidetik, menyalin save, lalu mengembalikan namanya. Jika aplikasi berhenti di tengah, aplikasi mengembalikan nama sendiri saat dibuka berikutnya (atau ketuk "Fix data folder").
+• Android 11 atau 12, cara lain: ketuk "Pick folder", pilih Android > data > com.rovio.baba, lalu "Use this folder".
+• Root atau aplikasi gratis Shizuku (mulai dengan Wireless Debugging): aplikasi memakainya otomatis.
+Lalu ketuk "Check access".
 
-LANGKAH 2 - KUNCI KAMU
-Tempel kunci 512 karakter dan ketuk "Save key". Kunci hanya tersimpan di ponsel ini.
+2 · KUNCI KAMU
+Tempel kunci 512 karakter lalu ketuk "Save key". Kunci hanya tersimpan di ponsel ini.
 
-LANGKAH 3 - MUAT
-Ketuk "Load my save". Kamu akan melihat gem dan level.
+3 · SAVE KAMU
+Dimuat otomatis. Kotak di bawah menampilkan nilai saat ini.
 
-LANGKAH 4 - UBAH
-Ketik angka yang kamu mau (kosongkan untuk tidak mengubah). Batas: mata uang sampai 999,999,999, level burung sampai 49, mantra sampai 20. Ketuk "Apply changes".
+4 SAMPAI 7 · PILIH
+• Mata uang dan spell: ketik angka. Kotak kosong mempertahankan nilai. Batas 999,999,999 (spell 9,999).
+• Journey: buka peta sampai level tertentu. "Move me" opsional.
+• Level burung: 50 ke atas adalah Legendary, sampai 700. Di atas 49 aplikasi memakai kurva token perkiraan; berhasil dimuat di ponsel sungguhan.
+• Unlock: aktifkan burung yang kamu mau (Fuzzy, Shade, Stella...). Burung yang sudah ada tampil terbuka. "All hats" memberi semua set topi. "Max slingshot" menandai setiap set sebagai ditingkatkan penuh.
 
-LANGKAH 5 - PASANG
-Tutup game, ketuk "Install to game", lalu buka game.
-
-ADA MASALAH?
-Ketuk "Restore a backup", pilih satu dan ketik 222.
-
-(Terjemahan mungkin ada kesalahan kecil.)
+8 · TERAPKAN & INSTAL
+Satu ketukan. Aplikasi memeriksa save dan index game, menulis file, lalu membacanya kembali. Setelah itu buka game.
+"Restore a backup" mengembalikan cadangan lama (ketik 222).

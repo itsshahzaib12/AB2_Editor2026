@@ -1,27 +1,28 @@
-MODE D'EMPLOI (environ 5 minutes)
+MODE D'EMPLOI (environ 3 minutes)
 
 AVANT DE COMMENCER
-• Fermez Angry Birds 2. Ouvrez-le une fois avant pour qu'il ait une sauvegarde. Le jeu a besoin d'internet à sa réouverture.
-• À vos risques et périls : modifier les données du jeu peut affecter votre compte. L'application fait une sauvegarde à chaque fois.
+• Fermez complètement Angry Birds 2. Ouvrez-le une fois avant pour qu'il ait une sauvegarde. Le jeu a besoin d'internet à la réouverture.
+• À vos risques : modifier les données du jeu peut affecter votre compte. L'appli fait une copie de secours à chaque appui sur "Check access".
 
-ÉTAPE 1 - ACCÉDER À LA SAUVEGARDE (bouton "Check access")
-• Android 10 ou plus ancien : autorisez simplement l'accès au stockage.
-• Android 11 ou 12 : touchez "Pick folder", choisissez Android > data > com.rovio.baba puis "Use this folder".
-• Android 13 ou plus récent : il faut le root ou l'application gratuite Shizuku. Installez Shizuku, démarrez-le avec le débogage sans fil (options pour les développeurs), touchez "Allow Shizuku" puis "Check access".
+1 · SE CONNECTER AU JEU
+• Android 10 ou plus ancien : autorisez simplement le stockage.
+• Android 11 ou plus récent, sans root : touchez "Rename trick". Autorisez "All files access", revenez, touchez à nouveau. L'appli renomme Android/data quelques millisecondes, copie la sauvegarde et remet le nom. Si l'appli est interrompue au milieu, elle remet le nom toute seule à la prochaine ouverture (ou touchez "Fix data folder").
+• Android 11 ou 12, autre méthode : touchez "Pick folder", choisissez Android > data > com.rovio.baba puis "Use this folder".
+• Root ou l'appli gratuite Shizuku (à lancer avec Wireless Debugging) : l'appli l'utilise toute seule.
+Puis touchez "Check access".
 
-ÉTAPE 2 - VOTRE CLÉ
+2 · VOTRE CLÉ
 Collez votre clé de 512 caractères et touchez "Save key". Elle reste uniquement sur ce téléphone.
 
-ÉTAPE 3 - CHARGER
-Touchez "Load my save". Vous devriez voir vos gemmes et votre niveau.
+3 · VOTRE SAUVEGARDE
+Elle se charge toute seule. Les cases ci-dessous montrent ce que vous avez maintenant.
 
-ÉTAPE 4 - MODIFIER
-Saisissez les nombres voulus (laissez vide pour ne rien changer). Limites : monnaies jusqu'à 999,999,999, niveau d'oiseau jusqu'à 49, sorts jusqu'à 20. Touchez "Apply changes".
+4 À 7 · CHOISIR
+• Monnaies et sorts : tapez un nombre. Une case vide garde la valeur. Limite 999,999,999 (sorts 9,999).
+• Journey : débloquez la carte jusqu'à un niveau. "Move me" est facultatif.
+• Niveau des oiseaux : 50 et plus = Legendary, jusqu'à 700. Au-dessus de 49, l'appli utilise une courbe de jetons estimée ; elle s'est chargée sans souci sur un vrai téléphone.
+• Unlock : activez les oiseaux voulus (Fuzzy, Shade, Stella...). Ceux que vous avez déjà apparaissent débloqués. "All hats" donne tous les chapeaux. "Max slingshot" marque chaque ensemble comme amélioré au maximum.
 
-ÉTAPE 5 - INSTALLER
-Fermez le jeu, touchez "Install to game" puis ouvrez le jeu.
-
-UN PROBLÈME ?
-Touchez "Restore a backup", choisissez une sauvegarde et tapez 222.
-
-(Les traductions peuvent contenir de petites erreurs.)
+8 · APPLIQUER ET INSTALLER
+Un appui. L'appli vérifie la sauvegarde et l'index du jeu, écrit le fichier puis le relit. Ensuite ouvrez le jeu.
+"Restore a backup" remet une ancienne copie (tapez 222).
